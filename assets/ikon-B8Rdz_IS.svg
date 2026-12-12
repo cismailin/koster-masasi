@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+  <radialGradient id="bg" cx="0.34" cy="0.36" r="0.85">
+    <stop offset="0" stop-color="#4FB0FF"/><stop offset="0.45" stop-color="#1E6FD9"/><stop offset="1" stop-color="#0B2545"/>
+  </radialGradient>
+  <radialGradient id="sun" cx="0.45" cy="0.4" r="0.6">
+    <stop offset="0" stop-color="#FFF4C2"/><stop offset="0.55" stop-color="#FFC53D"/><stop offset="1" stop-color="#F59E0B"/>
+  </radialGradient>
+  <linearGradient id="coin" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFE58A"/><stop offset="1" stop-color="#FFC53D"/>
+  </linearGradient>
+  <linearGradient id="lens" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2A3F66"/><stop offset="1" stop-color="#10223D"/>
+  </linearGradient>
+  <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D6E4F5"/>
+  </linearGradient>
+  <linearGradient id="wave1" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#2FD6D6"/><stop offset="1" stop-color="#13C2C2"/>
+  </linearGradient>
+  <clipPath id="hullClip"><path d="M150 620 L790 620 L885 575 Q872 690 800 765 L205 765 Q168 700 150 620 Z"/></clipPath>
+</defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <path d="M330 390L1930.0 390.0L1905.7 667.8ZM330 390L1833.5 937.2L1715.6 1190.0ZM330 390L1555.7 1418.5L1358.5 1615.7ZM330 390L1130.0 1775.6L877.2 1893.5ZM330 390L607.8 1965.7L330.0 1990.0ZM330 390L52.2 1965.7L-217.2 1893.5ZM330 390L-470.0 1775.6L-698.5 1615.7ZM330 390L-895.7 1418.5L-1055.6 1190.0ZM330 390L-1173.5 937.2L-1245.7 667.8ZM330 390L-1270.0 390.0L-1245.7 112.2ZM330 390L-1173.5 -157.2L-1055.6 -410.0ZM330 390L-895.7 -638.5L-698.5 -835.7ZM330 390L-470.0 -995.6L-217.2 -1113.5ZM330 390L52.2 -1185.7L330.0 -1210.0ZM330 390L607.8 -1185.7L877.2 -1113.5ZM330 390L1130.0 -995.6L1358.5 -835.7ZM330 390L1555.7 -638.5L1715.6 -410.0ZM330 390L1833.5 -157.2L1905.7 112.2Z" fill="#fff" opacity=".08"/>
+  <circle cx="330" cy="390" r="290" fill="#FFC53D" opacity=".22"/>
+  <circle cx="330" cy="390" r="232" fill="url(#sun)"/>
+
+  <!-- parıltılar -->
+  <path d="M905 176Q914.52 200.48 939 210Q914.52 219.52 905 244Q895.48 219.52 871 210Q895.48 200.48 905 176Z" fill="#fff"/>
+  <path d="M600 128Q606.16 143.84 622 150Q606.16 156.16 600 172Q593.84 156.16 578 150Q593.84 143.84 600 128Z" fill="#fff" opacity=".85"/>
+  <path d="M935 452Q940.04 464.96 953 470Q940.04 475.04 935 488Q929.96 475.04 917 470Q929.96 464.96 935 452Z" fill="#fff" opacity=".8"/>
+
+  <!-- uçan altınlar (ambardan fışkırıyor) -->
+  <g transform="rotate(14 812 300)">
+    <ellipse cx="812" cy="307.28" rx="40.56" ry="52" fill="#E8A300" stroke="#0B2545" stroke-width="11.2"/>
+    <ellipse cx="812" cy="300" rx="40.56" ry="52" fill="url(#coin)" stroke="#0B2545" stroke-width="11.2"/>
+    <ellipse cx="812" cy="300" rx="26" ry="35.36" fill="none" stroke="#E8A300" stroke-width="6.24"/>
+    <path d="M797.44 274q6.24 -8.32 15.6 -10.4" stroke="#fff" stroke-width="6.24" stroke-linecap="round" fill="none" opacity=".9"/>
+  </g>
+  <g transform="rotate(-12 668 410)">
+    <ellipse cx="668" cy="416.16" rx="34.32" ry="44" fill="#E8A300" stroke="#0B2545" stroke-width="11.2"/>
+    <ellipse cx="668" cy="410" rx="34.32" ry="44" fill="url(#coin)" stroke="#0B2545" stroke-width="11.2"/>
+    <ellipse cx="668" cy="410" rx="22" ry="29.92" fill="none" stroke="#E8A300" stroke-width="5.279999999999999"/>
+    <path d="M655.68 388q5.279999999999999 -7.04 13.2 -8.8" stroke="#fff" stroke-width="5.279999999999999" stroke-linecap="round" fill="none" opacity=".9"/>
+  </g>
+  <g transform="rotate(22 700 225)">
+    <ellipse cx="700" cy="229.76" rx="26.52" ry="34" fill="#E8A300" stroke="#0B2545" stroke-width="11.2"/>
+    <ellipse cx="700" cy="225" rx="26.52" ry="34" fill="url(#coin)" stroke="#0B2545" stroke-width="11.2"/>
+    <ellipse cx="700" cy="225" rx="17" ry="23.12" fill="none" stroke="#E8A300" stroke-width="4.08"/>
+    <path d="M690.48 208q4.08 -5.44 10.2 -6.800000000000001" stroke="#fff" stroke-width="4.08" stroke-linecap="round" fill="none" opacity=".9"/>
+  </g>
+
+  <!-- direk ve flama -->
+  <path d="M836 585 L836 470" stroke="#0B2545" stroke-width="12" stroke-linecap="round"/>
+  <path d="M842 474 L912 492 L842 512 Z" fill="#F2545B" stroke="#0B2545" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- ambar kapakları -->
+  <g stroke="#0B2545" stroke-width="12.8" stroke-linejoin="round">
+    <rect x="472" y="548" width="148" height="80" rx="12" fill="#1E6FD9"/>
+    <rect x="628" y="548" width="148" height="80" rx="12" fill="#1E6FD9"/>
+  </g>
+  <g stroke="#5AB0FF" stroke-width="8" stroke-linecap="round" opacity=".9">
+    <path d="M510 566v42M546 566v42M582 566v42M666 566v42M702 566v42M738 566v42"/>
+  </g>
+
+  <!-- tekne gövdesi -->
+  <path d="M150 620 L790 620 L885 575 Q872 690 800 765 L205 765 Q168 700 150 620 Z" fill="url(#hull)"/>
+  <g clip-path="url(#hullClip)">
+    <path d="M130 608 L790 608 L900 556 L900 610 L800 668 L130 668 Z" fill="#F2545B"/>
+    <path d="M130 668 L800 668 L900 610 L900 622 L800 682 L130 682 Z" fill="#0B2545" opacity=".18"/>
+    <circle cx="300" cy="712" r="13" fill="#0B2545" opacity=".75"/>
+    <circle cx="370" cy="712" r="13" fill="#0B2545" opacity=".75"/>
+  </g>
+  <path d="M150 620 L790 620 L885 575 Q872 690 800 765 L205 765 Q168 700 150 620 Z" fill="none" stroke="#0B2545" stroke-width="16" stroke-linejoin="round"/>
+
+  <!-- köprü üstü = patronun kafası -->
+  <rect x="200" y="402" width="232" height="222" rx="26" fill="url(#hull)" stroke="#0B2545" stroke-width="16"/>
+  <!-- güneş gözlüğü -->
+  <g stroke="#0B2545" stroke-width="10" stroke-linejoin="round">
+    <path d="M213 452 H307 Q312 452 310 460 L302 494 Q298 512 278 512 H244 Q222 512 218 494 L211 460 Q209 452 213 452 Z" fill="url(#lens)"/>
+    <path d="M325 452 H419 Q423 452 421 460 L414 494 Q410 512 388 512 H354 Q334 512 330 494 L322 460 Q320 452 325 452 Z" fill="url(#lens)"/>
+    <path d="M307 462 Q316 452 325 462" fill="none"/>
+  </g>
+  <path d="M228 468 l22 0 M340 468 l22 0" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+  <path d="M236 488 l40 -26 M348 488 l40 -26" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".35"/>
+  <!-- sırıtış -->
+  <path d="M262 546 Q316 604 370 546 Z" fill="#0B2545" stroke="#0B2545" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M272 553 H360 L354 562 H278 Z" fill="#fff"/>
+  <path d="M296 582 Q316 570 336 582 Q316 594 296 582 Z" fill="#F2545B"/>
+  <!-- yanaklar -->
+  <circle cx="238" cy="548" r="14" fill="#F2545B" opacity=".35"/>
+  <circle cx="394" cy="548" r="14" fill="#F2545B" opacity=".35"/>
+
+  <!-- kaptan şapkası (hafif yan yatık) -->
+  <g transform="rotate(-8 316 392)">
+    <path d="M196 352 Q186 270 316 262 Q446 270 436 352 Z" fill="#fff" stroke="#0B2545" stroke-width="16" stroke-linejoin="round"/>
+    <rect x="206" y="344" width="220" height="50" rx="10" fill="#0B2545"/>
+    <path d="M206 344 H426" stroke="#FFC53D" stroke-width="9"/>
+    <path d="M178 396 Q316 446 454 396 Q440 380 316 384 Q192 380 178 396 Z" fill="#10223D" stroke="#0B2545" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M214 400 Q316 428 418 400" stroke="#FFC53D" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <circle cx="316" cy="340" r="34" fill="#FFC53D" stroke="#0B2545" stroke-width="9"/>
+    <g stroke="#0B2545" stroke-width="7" stroke-linecap="round" fill="none">
+      <circle cx="316" cy="322" r="6"/>
+      <path d="M316 328 V360 M302 336 H330 M298 348 Q316 368 334 348"/>
+    </g>
+  </g>
+
+  <!-- dalgalar -->
+  <path d="M-130 778 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 L1100 1100 L-100 1100 Z" fill="url(#wave1)"/>
+  <path d="M-130 778 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0 q42.5 -34 85 0 t85 0" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity=".9"/>
+  <path d="M880 720Q885.6 734.4 900 740Q885.6 745.6 880 760Q874.4 745.6 860 740Q874.4 734.4 880 720Z" fill="#fff"/>
+  <circle cx="905" cy="770" r="14" fill="#fff"/><circle cx="160" cy="772" r="12" fill="#fff"/>
+  <path d="M-270 880 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 L1100 1100 L-100 1100 Z" fill="#1E6FD9"/>
+  <path d="M-270 880 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0 q52.5 -30 105 0 t105 0" fill="none" stroke="#7CC4FF" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+  <path d="M-220 960 q62.5 -24 125 0 t125 0 q62.5 -24 125 0 t125 0 q62.5 -24 125 0 t125 0 q62.5 -24 125 0 t125 0 q62.5 -24 125 0 t125 0 q62.5 -24 125 0 t125 0 L1100 1100 L-100 1100 Z" fill="#0B2545"/>
+</svg>
